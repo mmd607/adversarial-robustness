@@ -1,4 +1,13 @@
+<p align="center"><img src="docs/banner.svg" width="100%" alt="Adversarial robustness"></p>
+
 # Adversarial robustness: attacks, certificates, and the exact truth between them
+
+[![tests](https://github.com/mmd607/adversarial-robustness/actions/workflows/tests.yml/badge.svg)](https://github.com/mmd607/adversarial-robustness/actions/workflows/tests.yml)
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
+![Licence](https://img.shields.io/badge/licence-MIT-2f7a54)
+
+[What is implemented](#what-is-implemented) · [Results](#results-docsresultsjson) · [Honest caveats](#honest-caveats) · [Run it](#run-it)
 
 Attacks, adversarial training, certified training and randomized smoothing from scratch in PyTorch.
 
